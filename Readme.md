@@ -4,7 +4,7 @@ A colorful terminal-based number guessing game built with Python and the Rich li
 
 ## 📸 Screenshot
 
-![Number Guessing Game Demo](https://github.com/user-attachments/assets/c8d72aa7-7ac5-4ee1-bb15-dd2dbf57a0c3)
+![Number Guessing Game Demo](./screenshot.png)
 
 ## ✨ Features
 
